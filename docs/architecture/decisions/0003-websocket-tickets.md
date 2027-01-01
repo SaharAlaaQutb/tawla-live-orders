@@ -32,4 +32,4 @@ Issue **short-lived signed tickets** for WebSocket authentication:
 ## Related
 - `local-docs/IMPLEMENTATION_PLAN.md §8.6` Real-time design — Authentication
 - `local-docs/IMPLEMENTATION_PLAN.md §6.4` Channel groups
-- `local-docs/02-tawla-live-orders.md §4` Tech Stack — Django Channels
+- `docs/tawla-live-orders.md §2.3` Technology — Django Channels

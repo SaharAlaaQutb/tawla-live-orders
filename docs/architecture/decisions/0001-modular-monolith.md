@@ -47,4 +47,4 @@ presentation ──> application ──> domain
 ## Related
 - `local-docs/IMPLEMENTATION_PLAN.md §3` Architectural Approach
 - `local-docs/IMPLEMENTATION_PLAN.md §7` Repository Layout
-- `local-docs/02-tawla-live-orders.md §5` Architecture and Clean Code Rules
+- `docs/tawla-live-orders.md §6` Architecture
